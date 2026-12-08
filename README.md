@@ -159,7 +159,7 @@ As an API endpoint: Yes. Save the weekly table as an endpoint in Cotlet that ret
 
 #### How do I automate booth rent reminders and see who is overdue in Squire?
 
-Partly. Squire's Rent Collect charges weekly booth rent on the Executive or Titan plan and shows who has paid, who is overdue and who is not set up. With Cotlet, your agent reads that list and drafts a reminder for each overdue barber. Nothing is sent until you say yes.
+Yes. Squire's Rent Collect charges weekly booth rent on the Executive or Titan plan and shows who is overdue. With Cotlet, an automation reads that list every week in the cloud and sends a reminder to each overdue barber. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List the barbers who are overdue on booth rent in Squire and draft a short reminder for each one."
 
@@ -173,7 +173,7 @@ Ask your agent: "Draft a message to Squire Support asking them to let my clients
 
 #### Can AI tell me which Squire clients no-showed twice and should be set to pre-pay only?
 
-Partly. In Squire you mark a no-show in Past Appointments and can set the client to pre-pay only at that moment. Your CSM or Support has to turn the setting on. With Cotlet, your agent lists clients with two or more no-shows and sets them. Nothing changes until you say yes.
+Partly. In Squire you mark a no-show in Past Appointments and can set the client to pre-pay only at that moment. Your CSM or Support has to turn the setting on first, which Cotlet cannot do. Once it is on, Cotlet lists clients with two or more no-shows and sets them. Nothing changes until you say yes.
 
 Ask your agent: "List Squire clients with two or more no-shows and show me who is not yet set to pre-pay only. Change nothing yet."
 
@@ -217,7 +217,7 @@ As an API endpoint: Yes. Save the summary as an endpoint in Cotlet and call it e
 
 #### Can AI write and send a win-back text to Squire clients who have not been back in 6 weeks?
 
-Partly. Squire's Engage tab sends texts, emails and push messages, needs a verified bank account and reaches a client once every 30 days with the same campaign. With Cotlet, your agent lists clients not seen in 6 weeks and drafts a message for each. Nothing is sent until you say yes.
+Yes. Squire's Engage tab needs a verified bank account and reaches a client once every 30 days with the same campaign. With Cotlet, an automation finds clients not seen in 6 weeks every week and sends each a win-back text. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List Squire clients with no visit in 6 weeks and nothing booked, and draft a short win-back text for each."
 
@@ -239,7 +239,7 @@ Ask your agent: "Save every Squire client with phone, email, notes and last visi
 
 #### How do I import my clients from Booksy, Square or theCut into Squire without losing history?
 
-Partly. Squire's phone app imports from the Address Book, and the PRO plan lists a dedicated onboarding specialist who transfers your clients. Its help centre shows no self-serve file import. With Cotlet, your agent adds clients to Squire one by one from your spreadsheet. Nothing is created until you say yes.
+Partly. Squire's help centre shows no self-serve file import. With Cotlet, your agent adds clients to Squire one by one from your spreadsheet, names and contact details only. Past visits stay in your old app. Nothing is created until you say yes.
 
 Ask your agent: "Take the clients in this spreadsheet and add each one to Squire with name, phone and email. Show me the first five before you start."
 
@@ -247,7 +247,7 @@ Ask your agent: "Take the clients in this spreadsheet and add each one to Squire
 
 #### I use Square on my own and Squire through my shop. How do I stop double bookings between the two apps?
 
-Partly. Squire has no link to Square. It can block time from the Commander mobile calendar. With Cotlet, your agent compares your Square bookings with your Squire calendar, both signed in in your Cloud Browser, and blocks the overlapping times in Squire. Nothing is blocked until you say yes.
+Yes. Squire has no link to Square. It can block time from the Commander mobile calendar. With Cotlet, an automation compares your Square bookings with your Squire calendar every 15 minutes in the cloud and blocks the overlapping times in Squire. Nothing is blocked until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare my Square bookings with my Squire calendar for next week and block the Squire times that overlap. Show me the list first."
 
@@ -255,7 +255,7 @@ As an API endpoint: Yes. Save the overlap check as an endpoint in Cotlet and cal
 
 #### Can an AI agent book, reschedule and cancel appointments in Squire for my shop?
 
-Partly. Squire's own Operator books, moves and cancels for clients by phone, text or chat, as a $99 a month add-on in the US and Canada. With Cotlet, ChatGPT or Claude books and moves appointments in your signed-in Squire calendar. Cancelling stays with you. Nothing changes until you say yes.
+Yes. Squire's own Operator books, moves and cancels for clients by phone, text or chat, as a $99 a month add-on in the US and Canada. With Cotlet, ChatGPT or Claude books, moves and cancels appointments in your signed-in Squire calendar. Nothing changes until you say yes, then it does it itself.
 
 Ask your agent: "Move this afternoon's Squire appointments for Dre to Leo where Leo is free. Show me the list and wait for my OK."
 
